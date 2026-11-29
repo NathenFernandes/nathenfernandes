@@ -24,12 +24,6 @@ I'm a software engineer at [Boardy](https://www.boardy.ai/). Boardy is an AI sup
 - 💬 Ask me about Boardy, AI products, or engineering at a startup
 - 📫 Reach me at **nathen@boardy.ai**
 
-### What I build with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,nestjs,python,postgres,docker,aws&theme=light" alt="TypeScript, React, Next.js, Node.js, NestJS, Python, Postgres, Docker, AWS" />
-</p>
-
 ### Previous projects
 
 | Project | What it does |
